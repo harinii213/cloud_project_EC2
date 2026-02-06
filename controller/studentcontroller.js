@@ -45,7 +45,7 @@ exports.updateStudent = (req, res) => {
     }
     res.json({ message: "Student updated successfully" });
   });
-};
+}
 
 //delete
 exports.deleteStudent = (req, res) => {

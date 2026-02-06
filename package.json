@@ -2,6 +2,14 @@
   "name": "cloud-project-main",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/harinii213/student-crud-api#readme",
+  "bugs": {
+    "url": "https://github.com/harinii213/student-crud-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harinii213/student-crud-api.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
@@ -11,7 +19,12 @@
     "start": "node server.js"
   },
   "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
     "mysql2": "^3.16.2"
-  }
+  },
+  "devDependencies": {}
 }
